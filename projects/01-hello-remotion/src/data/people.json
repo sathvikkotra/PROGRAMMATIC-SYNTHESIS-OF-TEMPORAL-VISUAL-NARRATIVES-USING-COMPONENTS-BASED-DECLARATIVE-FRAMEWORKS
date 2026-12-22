@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Tony",
+    "position": "President",
+    "department": "CSE",
+    "year": "3rd",
+    "gmail": "sathvik@gmail.com",
+    "photo": "Tony.png",
+    "background": "bg1.jpeg"
+  },
+  {
+    "name": "Thor",
+    "position": "Vice President",
+    "department": "CSE",
+    "year": "3rd",
+    "gmail": "nizam@gmail.com",
+    "photo": "Thor.png",
+    "background": "bg2.jpeg"
+  },
+  {
+    "name": "Captain America",
+    "position": "General Secretary",
+    "department": "CSE",
+    "year": "3rd",
+    "gmail": "vishwak@gmail.com",
+    "photo": "Captain America.png",
+    "background": "bg3.jpeg"
+  },
+  {
+    "name": "Captain Marvel",
+    "position": "Finance Manager",
+    "department": "CSE",
+    "year": "3rd",
+    "gmail": "nikhitha@gmail.com",
+    "photo": "Captain Marvel.png",
+    "background": "bg4.jpeg"
+  },
+  {
+    "name": "Wanda",
+    "position": "Discipline Incharge",
+    "department": "CSE",
+    "year": "3rd",
+    "gmail": "bhargavi@gmail.com",
+    "photo": "Wanda.png",
+    "background": "bg5.jpeg"
+  },
+  {
+    "name": "Groot",
+    "position": "Hospitality Incharge",
+    "department": "EEE",
+    "year": "1st",
+    "gmail": "rahul@gmail.com",
+    "photo": "Groot.png",
+    "background": "bg6.jpeg"
+  },
+  {
+    "name": "Dr Doom",
+    "position": "Member",
+    "department": "ECE",
+    "year": "2nd",
+    "gmail": "Vignesh@gmail.com",
+    "photo": "Dr Doom.png",
+    "background": "bg7.jpeg"
+  },
+  {
+    "name": "Hulk",
+    "position": "Fighter",
+    "department": "Civil",
+    "year": "3rd",
+    "gmail": "Bunny@gmail.com",
+    "photo": "Hulk.png",
+    "background": "bg8.jpeg"
+  }
+]
